@@ -1,0 +1,37 @@
+# 1) Create the project root
+mkdir -p ~/Projects
+cd ~/Projects
+mkdir -p simple-casino
+
+# 2) Create the Flutter scaffold directories (you’ll fill in files next)
+cd simple-casino
+mkdir -p android ios lib/{models,engines,tutorials,services,ui/screens,ui/widgets,data} assets firebase_config
+
+# 3) Create a minimal pubspec.yaml (will be expanded later)
+cat > pubspec.yaml << 'YAML'
+name: simple_casino
+description: Educational casino table games trainer (Phase 1 MVP)
+publish_to: "none"
+version: 0.1.0
+
+environment:
+  sdk: ">=2.19.0 <3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.2
+  provider: ^6.0.0
+  hive: ^2.0.4
+  hive_flutter: ^1.1.0
+  path_provider: ^2.0.14
+  firebase_core: ^2.15.0
+  firebase_auth: ^4.3.0
+  cloud_firestore: ^4.3.0
+  http: ^0.14.0
+  in_app_purchase: ^4.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+YAML
